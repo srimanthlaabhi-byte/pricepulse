@@ -1,0 +1,15 @@
+# Backend env
+backend/.env
+
+# Pytest cache
+.pytest_cache
+
+# Python cache files
+**/__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode
+
+# Prod env
+.env.production
